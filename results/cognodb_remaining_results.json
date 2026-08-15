@@ -1,0 +1,48 @@
+{
+  "database": "CognoDB",
+  "timestamp_utc": "2026-08-15T13:00:06.657676+00:00",
+  "dataset": {
+    "nodes": 37700,
+    "relationships": 289003
+  },
+  "benchmark": {
+    "warmup_iterations": 20,
+    "measurement_iterations": 100,
+    "seed": 42
+  },
+  "results": [
+    {
+      "metric": "Point lookup",
+      "status": "completed",
+      "successful_iterations": 100,
+      "requested_iterations": 100,
+      "p50_ms": 311.025,
+      "p95_ms": 542.186,
+      "min_ms": 271.881,
+      "max_ms": 733.167,
+      "mean_ms": 350.309
+    },
+    {
+      "metric": "Filtered lookup",
+      "status": "completed",
+      "successful_iterations": 100,
+      "requested_iterations": 100,
+      "p50_ms": 394.827,
+      "p95_ms": 698.866,
+      "min_ms": 296.841,
+      "max_ms": 809.335,
+      "mean_ms": 423.876
+    },
+    {
+      "metric": "Aggregation - count users",
+      "status": "completed",
+      "successful_iterations": 100,
+      "requested_iterations": 100,
+      "p50_ms": 337.121,
+      "p95_ms": 631.054,
+      "min_ms": 267.996,
+      "max_ms": 1164.242,
+      "mean_ms": 397.213
+    }
+  ]
+}

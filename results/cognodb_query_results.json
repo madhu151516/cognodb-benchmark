@@ -1,0 +1,113 @@
+{
+  "database": "CognoDB",
+  "timestamp_utc": "2026-08-15T12:50:09.620773+00:00",
+  "dataset": {
+    "nodes": null,
+    "relationships": null
+  },
+  "benchmark": {
+    "warmup_iterations": 20,
+    "measurement_iterations": 100,
+    "seed": 42
+  },
+  "results": [
+    {
+      "metric": "1-hop traversal",
+      "requested_iterations": 100,
+      "successful_iterations": 100,
+      "failed_iterations": 0,
+      "warmup_iterations": 20,
+      "warmup_failures": 0,
+      "status": "completed",
+      "p50_ms": 388.605,
+      "p95_ms": 636.645,
+      "min_ms": 278.531,
+      "max_ms": 786.87,
+      "mean_ms": 424.308
+    },
+    {
+      "metric": "2-hop traversal",
+      "requested_iterations": 100,
+      "successful_iterations": 100,
+      "failed_iterations": 0,
+      "warmup_iterations": 20,
+      "warmup_failures": 0,
+      "status": "completed",
+      "p50_ms": 377.982,
+      "p95_ms": 886.381,
+      "min_ms": 281.541,
+      "max_ms": 1792.618,
+      "mean_ms": 445.432
+    },
+    {
+      "metric": "3-hop traversal",
+      "requested_iterations": 100,
+      "successful_iterations": 2,
+      "failed_iterations": 2,
+      "warmup_iterations": 20,
+      "warmup_failures": 1,
+      "status": "completed_with_possible_failures",
+      "p50_ms": 732.729,
+      "p95_ms": 786.149,
+      "min_ms": 673.374,
+      "max_ms": 792.084,
+      "mean_ms": 732.729,
+      "errors": [
+        "ServiceUnavailable: Couldn't connect to db-ba66c180.databases.cognodb.com:7687 (resolved to ('8.234.181.95:7687',)):\nConnection to 8.234.181.95:7687 closed with incomplete handshake response",
+        "ServiceUnavailable: Failed to read from defunct connection IPv4Address(('db-ba66c180.databases.cognodb.com', 7687)) (ResolvedIPv4Address(('8.234.181.95', 7687)))"
+      ]
+    },
+    {
+      "metric": "Point lookup",
+      "requested_iterations": 100,
+      "successful_iterations": 0,
+      "failed_iterations": 1,
+      "warmup_iterations": 20,
+      "warmup_failures": 1,
+      "status": "failed",
+      "p50_ms": null,
+      "p95_ms": null,
+      "min_ms": null,
+      "max_ms": null,
+      "mean_ms": null,
+      "errors": [
+        "ServiceUnavailable: Couldn't connect to db-ba66c180.databases.cognodb.com:7687 (resolved to ('8.234.181.95:7687',)):\nConnection to 8.234.181.95:7687 closed with incomplete handshake response"
+      ]
+    },
+    {
+      "metric": "Filtered lookup",
+      "requested_iterations": 100,
+      "successful_iterations": 0,
+      "failed_iterations": 1,
+      "warmup_iterations": 20,
+      "warmup_failures": 1,
+      "status": "failed",
+      "p50_ms": null,
+      "p95_ms": null,
+      "min_ms": null,
+      "max_ms": null,
+      "mean_ms": null,
+      "errors": [
+        "ServiceUnavailable: Couldn't connect to db-ba66c180.databases.cognodb.com:7687 (resolved to ('8.234.181.95:7687',)):\nConnection to 8.234.181.95:7687 closed with incomplete handshake response"
+      ]
+    },
+    {
+      "metric": "Aggregation - count users",
+      "requested_iterations": 100,
+      "successful_iterations": 0,
+      "failed_iterations": 2,
+      "warmup_iterations": 20,
+      "warmup_failures": 0,
+      "status": "failed",
+      "p50_ms": null,
+      "p95_ms": null,
+      "min_ms": null,
+      "max_ms": null,
+      "mean_ms": null,
+      "errors": [
+        "ServiceUnavailable: Couldn't connect to db-ba66c180.databases.cognodb.com:7687 (resolved to ('8.234.181.95:7687',)):\nConnection to 8.234.181.95:7687 closed with incomplete handshake response",
+        "ServiceUnavailable: Couldn't connect to db-ba66c180.databases.cognodb.com:7687 (resolved to ('8.234.181.95:7687',)):\nConnection to 8.234.181.95:7687 closed with incomplete handshake response"
+      ]
+    }
+  ]
+}
