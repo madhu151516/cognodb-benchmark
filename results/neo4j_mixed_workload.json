@@ -1,0 +1,26 @@
+{
+  "database": "Neo4j",
+  "timestamp_utc": "2026-08-15T15:39:10.079651",
+  "workload": {
+    "clients": 10,
+    "duration_seconds": 60.016,
+    "target_read_percent": 80,
+    "target_write_percent": 20
+  },
+  "operations": {
+    "successful_reads": 61413,
+    "successful_writes": 15397,
+    "failed_reads": 0,
+    "failed_writes": 0,
+    "successful_total": 76810,
+    "failed_total": 0
+  },
+  "performance": {
+    "throughput_ops_per_second": 1279.823,
+    "observed_read_percent": 79.95,
+    "observed_write_percent": 20.05,
+    "p50_ms": 7.313,
+    "p95_ms": 12.379,
+    "mean_ms": 7.75
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "database": "Neo4j",
+  "timestamp_utc": "2026-08-15T15:25:35.271086+00:00",
+  "dataset": {
+    "nodes": 37700,
+    "relationships": 289003
+  },
+  "benchmark": {
+    "warmup_iterations": 20,
+    "measurement_iterations": 100,
+    "seed": 42
+  },
+  "results": [
+    {
+      "metric": "1-hop traversal",
+      "requested_iterations": 100,
+      "successful_iterations": 100,
+      "failed_iterations": 0,
+      "warmup_iterations": 20,
+      "warmup_failures": 0,
+      "status": "completed",
+      "p50_ms": 3.143,
+      "p95_ms": 4.158,
+      "min_ms": 2.387,
+      "max_ms": 7.379,
+      "mean_ms": 3.258
+    },
+    {
+      "metric": "2-hop traversal",
+      "requested_iterations": 100,
+      "successful_iterations": 100,
+      "failed_iterations": 0,
+      "warmup_iterations": 20,
+      "warmup_failures": 0,
+      "status": "completed",
+      "p50_ms": 5.089,
+      "p95_ms": 12.909,
+      "min_ms": 2.29,
+      "max_ms": 19.538,
+      "mean_ms": 6.068
+    },
+    {
+      "metric": "3-hop traversal",
+      "requested_iterations": 100,
+      "successful_iterations": 100,
+      "failed_iterations": 0,
+      "warmup_iterations": 20,
+      "warmup_failures": 0,
+      "status": "completed",
+      "p50_ms": 70.564,
+      "p95_ms": 329.119,
+      "min_ms": 2.81,
+      "max_ms": 500.955,
+      "mean_ms": 109.815
+    },
+    {
+      "metric": "Point lookup",
+      "requested_iterations": 100,
+      "successful_iterations": 100,
+      "failed_iterations": 0,
+      "warmup_iterations": 20,
+      "warmup_failures": 0,
+      "status": "completed",
+      "p50_ms": 2.449,
+      "p95_ms": 2.984,
+      "min_ms": 1.968,
+      "max_ms": 4.615,
+      "mean_ms": 2.513
+    },
+    {
+      "metric": "Filtered lookup",
+      "requested_iterations": 100,
+      "successful_iterations": 100,
+      "failed_iterations": 0,
+      "warmup_iterations": 20,
+      "warmup_failures": 0,
+      "status": "completed",
+      "p50_ms": 2.895,
+      "p95_ms": 4.395,
+      "min_ms": 2.122,
+      "max_ms": 6.678,
+      "mean_ms": 3.102
+    },
+    {
+      "metric": "Aggregation - count users",
+      "requested_iterations": 100,
+      "successful_iterations": 100,
+      "failed_iterations": 0,
+      "warmup_iterations": 20,
+      "warmup_failures": 0,
+      "status": "completed",
+      "p50_ms": 3.247,
+      "p95_ms": 5.235,
+      "min_ms": 2.133,
+      "max_ms": 5.865,
+      "mean_ms": 3.488
+    }
+  ]
+}

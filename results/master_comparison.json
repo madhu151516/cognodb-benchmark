@@ -1,0 +1,76 @@
+{
+  "benchmark": {
+    "dataset_nodes": {
+      "cognodb": 37700,
+      "neo4j": 37700
+    },
+    "dataset_relationships": {
+      "cognodb": 289003,
+      "neo4j": 289003
+    },
+    "query_iterations": 100,
+    "warmup_iterations": 20,
+    "mixed_clients": 10,
+    "mixed_duration_seconds": 60,
+    "mixed_target_read_percent": 80,
+    "mixed_target_write_percent": 20
+  },
+  "query_comparison": {
+    "results": [
+      {
+        "metric": "Point lookup",
+        "cognodb_p50_ms": 311.025,
+        "neo4j_p50_ms": 2.449,
+        "cognodb_p95_ms": 542.186,
+        "neo4j_p95_ms": 2.984,
+        "winner_p50": "Neo4j",
+        "difference_percent": 99.21
+      },
+      {
+        "metric": "Filtered lookup",
+        "cognodb_p50_ms": 394.827,
+        "neo4j_p50_ms": 2.895,
+        "cognodb_p95_ms": 698.866,
+        "neo4j_p95_ms": 4.395,
+        "winner_p50": "Neo4j",
+        "difference_percent": 99.27
+      },
+      {
+        "metric": "Aggregation - count users",
+        "cognodb_p50_ms": 337.121,
+        "neo4j_p50_ms": 3.247,
+        "cognodb_p95_ms": 631.054,
+        "neo4j_p95_ms": 5.235,
+        "winner_p50": "Neo4j",
+        "difference_percent": 99.04
+      }
+    ],
+    "cognodb_wins": 0,
+    "neo4j_wins": 3,
+    "ties": 0
+  },
+  "mixed_workload_comparison": {
+    "throughput": {
+      "cognodb_ops_sec": 32.389,
+      "neo4j_ops_sec": 1279.823,
+      "winner": "Neo4j",
+      "neo4j_advantage_x": 39.51
+    },
+    "p50_latency": {
+      "cognodb_ms": 298.511,
+      "neo4j_ms": 7.313,
+      "winner": "Neo4j",
+      "neo4j_advantage_x": 40.82
+    },
+    "p95_latency": {
+      "cognodb_ms": 333.718,
+      "neo4j_ms": 12.379,
+      "winner": "Neo4j",
+      "neo4j_advantage_x": 26.96
+    }
+  },
+  "mixed_workload_successful_operations": {
+    "cognodb": 1952,
+    "neo4j": 76810
+  }
+}
