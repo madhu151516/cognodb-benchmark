@@ -1,26 +1,26 @@
 {
   "database": "CognoDB",
-  "timestamp_utc": "2026-08-15T13:11:27.042564",
+  "timestamp_utc": "2026-08-15T15:31:31.095027",
   "workload": {
     "clients": 10,
-    "duration_seconds": 60.31,
+    "duration_seconds": 60.268,
     "target_read_percent": 80,
     "target_write_percent": 20
   },
   "operations": {
-    "successful_reads": 1269,
-    "successful_writes": 362,
+    "successful_reads": 1538,
+    "successful_writes": 414,
     "failed_reads": 0,
     "failed_writes": 0,
-    "successful_total": 1631,
+    "successful_total": 1952,
     "failed_total": 0
   },
   "performance": {
-    "throughput_ops_per_second": 27.044,
-    "observed_read_percent": 77.81,
-    "observed_write_percent": 22.19,
-    "p50_ms": 308.494,
-    "p95_ms": 659.966,
-    "mean_ms": 368.921
+    "throughput_ops_per_second": 32.389,
+    "observed_read_percent": 78.79,
+    "observed_write_percent": 21.21,
+    "p50_ms": 298.511,
+    "p95_ms": 333.718,
+    "mean_ms": 308.2
   }
 }
